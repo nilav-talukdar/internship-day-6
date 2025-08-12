@@ -27,7 +27,7 @@ form/
 
 1. **Clone the repository**
    ```bash
-   git clone <repo-url>
+   git clone https://github.com/nilav-talukdar/internship-day-6.git
    cd form
    ```
 2. **Install dependencies** (if using Vite or Bun)
